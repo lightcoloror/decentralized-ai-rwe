@@ -1,0 +1,34 @@
+{
+  "status": "FAIL",
+  "scope": "P2 real identity sub-gate only",
+  "generated_at": "2026-10-22T12:48:59.672001+08:00",
+  "run_id": "SYN-identity-integration-9648f9fb",
+  "code_digest": "6f337cbba5b3383fdafd7660b3c025a9f79f446c89cde606d063750122e7b7eb",
+  "checks": [
+    {
+      "id": "anonymous_denied",
+      "status": "PASS"
+    },
+    {
+      "id": "forged_header_denied",
+      "status": "PASS"
+    }
+  ],
+  "consent_flow": "NOT_TESTED",
+  "error_type": "HTTPStatusError",
+  "stop": {
+    "even": "STOPPED",
+    "odd": "STOPPED",
+    "app": "STOPPED",
+    "opa": "STOPPED",
+    "keycloak": "STOPPED"
+  },
+  "completed_at": "2026-10-22T12:49:37.731226+08:00",
+  "publication_projection": {
+    "original_sha256": "fd367db4d00f25178c2902de3be7db0beeb0cc3f6bcf319e70573983910b8167",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

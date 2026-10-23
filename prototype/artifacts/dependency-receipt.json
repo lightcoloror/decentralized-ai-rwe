@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-10-22T13:59:14.003233+08:00",
+  "scope": "P0 component execution, not identity workflow",
+  "status": "PASS",
+  "application_services_started": false,
+  "ptds_commit": "822f94a70b3a406b6754d63cd6c7a132d9a44e10",
+  "wheel_files": 32,
+  "binary_files": 506,
+  "python": {
+    "prefix": "<ORIGINAL_LOCAL_PATH>",
+    "python": "3.13.5",
+    "packages": {
+      "fastapi": "0.138.2",
+      "uvicorn": "0.34.0",
+      "pydantic": "2.13.4",
+      "httpx": "0.28.1",
+      "Authlib": "1.9.1",
+      "pytest": "9.0.3",
+      "playwright": "1.54.0",
+      "tzdata": "2025.2",
+      "psutil": "7.0.0"
+    }
+  },
+  "opa": {
+    "version": "Version: 1.21.3\nBuild Commit: fa9da828ec764aed7ff0ddb0ea12316edde9a8c9-dirty\nBuild Timestamp: 2026-10-19T21:15:59Z\nBuild Hostname: \nGo Version: go1.27.2\nPlatform: windows/amd64\nRego Version: v1\nWebAssembly: available",
+    "actual_eval": true
+  },
+  "java": {
+    "version": "openjdk 21.0.8 2025-07-15 LTS\nOpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)",
+    "executable_sha256": "8853c818fd84d27656b4ce1cc97371e9542e83540899b000a91b0770be40421b"
+  },
+  "narayana_pid_probe": {
+    "result": "MBeanProcessId matches actual JVM PID",
+    "jvm_option": "-DCoreEnvironmentBean.processImplementationClassName=com.arjuna.ats.internal.arjuna.utils.MBeanProcessId"
+  },
+  "keycloak": {
+    "version": "\"Appending additional Java properties to JAVA_OPTS\"\nKeycloak 26.8.1\nJVM: 21.0.8 (Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.8+9-LTS)\nOS: Windows 11 10.0 amd64",
+    "java_home": "<ORIGINAL_LOCAL_PATH> Files/Eclipse Adoptium/jdk-21.0.8.9-hotspot",
+    "oidc_flow_tested": false
+  },
+  "locks": {
+    "ptds-source.lock.json": "300cb16860185f1704838507ed3c635066d9f07469795404fef2dbe6bc5fd897",
+    "python-wheels.lock.json": "1a5d591bede18b70f70f93b00c2fd67a167f4be1760c1e0644ffc95563544a7a",
+    "binary-lock.json": "0e93b354cdaa5d6a41f898278596b400fd325b833e31db260e4c79785bab3ad2"
+  },
+  "publication_projection": {
+    "original_sha256": "6721c9f4fb18a59863160935538b8e6a2d0e58d23bbfd856af6374ae1a31c679",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

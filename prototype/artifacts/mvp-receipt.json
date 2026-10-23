@@ -1,0 +1,844 @@
+{
+  "G2": "PASS",
+  "build_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "generated_at": "2026-10-22T13:58:44.807767+08:00",
+  "scope": "Windows local synthetic multi-party workflow with fixed AI fixture",
+  "production_ready": false,
+  "clinical_validation": false,
+  "P5": "PASS",
+  "P0": "PASS",
+  "P1": "PASS",
+  "P2": "PASS",
+  "P3": "PASS",
+  "P4": "PASS",
+  "unit_test_cases": 97,
+  "traceability": {
+    "T": [
+      {
+        "id": "T-01",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_ai_fixture_preserves_question_never_confirms",
+          "test_confirmed_fixed_protocol_only_and_idempotency"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-02",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_per_study_read_rights_not_global_roles"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "P4",
+            "check": "knowledge_and_discovery_not_data_bypasses"
+          }
+        ]
+      },
+      {
+        "id": "T-03",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_unknown_unit_and_future_rejected_before_native_save",
+          "test_later_correction_and_retraction_do_not_rewrite_as_known"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-04",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_active_authority_and_exact_expiry_not_json_assertion"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-05",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_unknown_conditions_do_not_issue"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-06",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_only_owner_decides_and_reason_is_optional",
+          "test_no_response_distinct_and_counter_does_not_grant"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-07",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_resource_alone_cannot_execute"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "before",
+            "check": "real_resource_without_consent_waits"
+          }
+        ]
+      },
+      {
+        "id": "T-08",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_counter_terms_require_new_protocol_and_resource_acceptance"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-09",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_optional_review_absent_is_not_claimed_reviewed"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-10",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_quarantine_and_review_gate"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "before",
+            "check": "actual_result_quarantined"
+          }
+        ]
+      },
+      {
+        "id": "T-11",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_auto_rule_toggle_does_not_revoke_issued_grant"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-12",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_manifest_tamper_no_arbitrary_sql_or_wrong_actor",
+          "test_counter_terms_require_new_protocol_and_resource_acceptance"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-13",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_revoke_before_read_zero_usage",
+          "test_queued_cancel_has_no_execution_side_effect"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "after",
+            "check": "F_21_revoked_before_new_version"
+          }
+        ]
+      },
+      {
+        "id": "T-14",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_revoke_between_view_and_domain_exit_quarantines",
+          "test_live_pid_is_unknown_stop_not_claimed_stopped",
+          "test_node_offline_revoke_commits_barrier_but_reports_unknown",
+          "test_withdraw_during_preparation_never_reports_stopped_early"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-15",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_barrier_first_prevents_commit_even_after_permit_check",
+          "test_commit_first_retained_and_timeout_reconciles_same_id"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-16",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_ai_fixture_preserves_question_never_confirms",
+          "test_optional_capabilities_fail_closed",
+          "test_unsupported_template_not_silently_substituted"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-17",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_output_extra_fields_logs_and_exception_details_blocked"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-18",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_disclosure_history_blocks_differencing_and_cross_study_bypass"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-19",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_late_missing_record_does_not_cross_cutoff",
+          "test_later_correction_and_retraction_do_not_rewrite_as_known"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-20",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_contribution_schema_replay_conflict_and_quarantine",
+          "test_commit_first_retained_and_timeout_reconciles_same_id"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-21",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_independent_fixed_answers"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "before",
+            "check": "independent_count_and_exact_decimal_sum"
+          },
+          {
+            "receipt": "after",
+            "check": "independent_count_and_exact_decimal_sum"
+          }
+        ]
+      },
+      {
+        "id": "T-22",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_counter_terms_require_new_protocol_and_resource_acceptance"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-23",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_materials_receipt_and_restart_are_content_bound"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "before",
+            "check": "materials_received_with_result"
+          }
+        ]
+      },
+      {
+        "id": "T-24",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_process_restart_invalidates_transient_handles"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "after",
+            "check": "old_realm_token_rejected"
+          },
+          {
+            "receipt": "after",
+            "check": "restart_preserves_native_records"
+          }
+        ]
+      },
+      {
+        "id": "T-25",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_per_study_read_rights_not_global_roles",
+          "test_other_account_cannot_read_task_or_temporary_result"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "P4",
+            "check": "knowledge_and_discovery_not_data_bypasses"
+          }
+        ]
+      },
+      {
+        "id": "T-26",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_other_account_cannot_read_task_or_temporary_result"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "before",
+            "check": "review_only_aggregate_no_detail"
+          }
+        ]
+      },
+      {
+        "id": "T-27",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_missing_fields_fail_closed",
+          "test_real_defaults_rejected"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-28",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_native_six_rows_reopen_and_idempotency",
+          "test_source_reference_resolves_to_exact_fixture_bytes"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-29",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_active_authority_and_exact_expiry_not_json_assertion"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-30",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_wrong_or_legacy_credentials_no_read_or_creation",
+          "test_cross_owner_and_old_lab_view_denied"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-31",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_missing_availability_is_not_guessed",
+          "test_real_nature_replay_and_ambiguous_time_rejected"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-32",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_small_cells_missing_and_unknown_values",
+          "test_small_domain_rejected_before_data_access"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-33",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_unequal_domains_weight_people_not_domains",
+          "test_duplicate_subjects_and_domain_contributions"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-34",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_output_extra_fields_logs_and_exception_details_blocked",
+          "test_logging_and_error_cannot_carry_values"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-35",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_policy_failure_and_conflicting_terms_fail_closed",
+          "test_resource_outage_and_small_domain_do_not_read"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "after",
+            "check": "offline_identity_and_node_fail_closed"
+          }
+        ]
+      },
+      {
+        "id": "T-36",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_revoke_reopen_and_idempotency_conflict",
+          "test_contribution_schema_replay_conflict_and_quarantine"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "P4",
+            "check": "explicit_permit_renewal_same_release_new_revision"
+          }
+        ]
+      },
+      {
+        "id": "T-37",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_exact_expiry_result_mismatch_and_permit_reuse",
+          "test_barrier_first_prevents_commit_even_after_permit_check"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-38",
+        "status": "NOT_RUN",
+        "mode": "G3 excluded",
+        "reason": "vantage6 and true federated backend not enabled"
+      },
+      {
+        "id": "T-39",
+        "status": "PASS",
+        "mode": "executed component assertions",
+        "tests": [
+          "test_missing_changed_and_unlisted_source_refused",
+          "test_unsupported_template_not_silently_substituted"
+        ],
+        "actual_checks": []
+      },
+      {
+        "id": "T-40",
+        "status": "PASS",
+        "mode": "executed component assertions and actual service/browser flow",
+        "tests": [
+          "test_independent_fixed_answers",
+          "test_missing_changed_and_unlisted_source_refused"
+        ],
+        "actual_checks": [
+          {
+            "receipt": "before",
+            "check": "restart_preserves_ack_and_content"
+          },
+          {
+            "receipt": "after",
+            "check": "actual_received_content_matches_ledger"
+          }
+        ]
+      }
+    ],
+    "WIN": [
+      {
+        "id": "WIN-01",
+        "status": "PASS",
+        "refs": [
+          "T-39",
+          "T-40"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-02",
+        "status": "PASS",
+        "refs": [
+          "T-27",
+          "T-30"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-03",
+        "status": "PASS",
+        "refs": [
+          "T-03",
+          "T-28",
+          "T-36"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-04",
+        "status": "PASS",
+        "refs": [
+          "T-24",
+          "T-27",
+          "T-30"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-05",
+        "status": "PASS",
+        "refs": [
+          "T-28",
+          "T-36"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-06",
+        "status": "PASS",
+        "refs": [
+          "T-03",
+          "T-27",
+          "T-39"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-07",
+        "status": "PASS",
+        "refs": [
+          "T-19",
+          "T-31"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-08",
+        "status": "PASS",
+        "refs": [
+          "T-29",
+          "T-30",
+          "T-35"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-09",
+        "status": "PASS",
+        "refs": [
+          "T-05",
+          "T-06",
+          "T-07",
+          "T-08",
+          "T-10",
+          "T-13",
+          "T-14",
+          "T-15",
+          "T-20",
+          "T-21",
+          "T-33"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-10",
+        "status": "PASS",
+        "refs": [
+          "T-15",
+          "T-16",
+          "T-17",
+          "T-18",
+          "T-25",
+          "T-34",
+          "T-37"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-11",
+        "status": "NOT_RUN",
+        "reason": "OCR or medication extension excluded"
+      },
+      {
+        "id": "WIN-12",
+        "status": "NOT_RUN",
+        "reason": "OCR or medication extension excluded"
+      },
+      {
+        "id": "WIN-13",
+        "status": "NOT_RUN",
+        "reason": "OCR or medication extension excluded"
+      },
+      {
+        "id": "WIN-14",
+        "status": "NOT_RUN",
+        "reason": "OCR or medication extension excluded"
+      },
+      {
+        "id": "WIN-15",
+        "status": "NOT_RUN",
+        "reason": "OCR or medication extension excluded"
+      },
+      {
+        "id": "WIN-16",
+        "status": "PASS",
+        "refs": [
+          "T-24",
+          "T-39",
+          "T-40"
+        ],
+        "mode": "local native/component/actual runtime proofs"
+      },
+      {
+        "id": "WIN-17",
+        "status": "NOT_RUN",
+        "reason": "OCR or medication extension excluded"
+      },
+      {
+        "id": "WIN-18",
+        "status": "PASS",
+        "refs": [
+          "T-03",
+          "T-19",
+          "T-27",
+          "T-28",
+          "T-29",
+          "T-30",
+          "T-31",
+          "T-34",
+          "T-40"
+        ],
+        "mode": "Windows synthetic selected combination; OCR always disabled"
+      }
+    ],
+    "ENV": [
+      {
+        "id": "ENV-01",
+        "status": "PASS",
+        "mode": "fixed source, wheel, distribution, installed-file and code hashes"
+      },
+      {
+        "id": "ENV-02",
+        "status": "PASS",
+        "mode": "P1 real native import and restart"
+      },
+      {
+        "id": "ENV-03",
+        "status": "PASS",
+        "mode": "trusted Windows host, per-node directories and minimal views; NOT OS hostile-code isolation"
+      },
+      {
+        "id": "ENV-04",
+        "status": "NOT_RUN",
+        "mode": "G3 Docker/Kubernetes/remote network enforcement not enabled; NOT_RUN"
+      },
+      {
+        "id": "ENV-05",
+        "status": "NOT_RUN",
+        "mode": "G3 cross-backend equivalence not enabled; NOT_RUN"
+      },
+      {
+        "id": "ENV-06",
+        "status": "PASS",
+        "mode": "sampled owned descendant RSS/CPU and volume free space; see resource_measurement"
+      },
+      {
+        "id": "ENV-07",
+        "status": "PASS",
+        "mode": "actual full restart and receipt/revocation checks"
+      },
+      {
+        "id": "ENV-08",
+        "status": "PASS",
+        "mode": "separate component/runtime/fixture/NOT_RUN receipts"
+      }
+    ],
+    "notes": [
+      "T-24 reconstructs a fresh synthetic space from fixed source/fixtures with fresh identities; not migration of real data.",
+      "T-16 has no live model or arbitrary tool execution. No claim of adversarial LLM security.",
+      "T-14/15 exact interleavings use controlled component tests; real service outages separately recorded.",
+      "WIN-18 tests the only enabled base combination. OCR enabled-mode regression is NOT_RUN."
+    ]
+  },
+  "proofs": {
+    "P0": {
+      "run_id": null,
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    },
+    "P1": {
+      "run_id": "SYN-G1-668cfefa1aad",
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    },
+    "P2": {
+      "run_id": "SYN-P2-206e4baee0",
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    },
+    "before": {
+      "run_id": "SYN-P3-before-d4334f82",
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    },
+    "after": {
+      "run_id": "SYN-P3-after-ce8bc4db",
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    },
+    "P3": {
+      "run_id": null,
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    },
+    "P4": {
+      "run_id": "SYN-P4-ui-69180ffb",
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    }
+  },
+  "claim": "Windows 本机、纯合成数据、AI 替身的多人授权研究闭环通过验收。",
+  "G3": "NOT_RUN",
+  "real_ai": "NOT_RUN",
+  "OCR": "NOT_RUN",
+  "real_data": "NOT_USED",
+  "test_mode_note": "Fault cases include deterministic component tests; not a claim that every fault was injected into live services.",
+  "resource_measurement": {
+    "sample_interval_seconds": 1,
+    "peak_descendant_sum_rss_MiB": 4280.82,
+    "peak_descendant_cpu_core_percent": 1364.3,
+    "volume_free_GiB_start": 9.903,
+    "volume_free_GiB_min": 9.099,
+    "gpu": "NOT_USED",
+    "maintenance_owner": "local operator; production maintainer not appointed",
+    "measurement_note": "Sampled sum RSS of owned descendant processes; shared pages may be counted twice. CPU 100% means one core; short peaks may be missed. Disk free is volume-wide, not exclusively this project.",
+    "volume_free_GiB_end": 9.113
+  },
+  "completed_at": "2026-10-22T14:07:23.02706+08:00",
+  "steps": [
+    {
+      "id": "unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T13:58:44.8078+08:00",
+      "completed_at": "2026-10-22T13:59:13.854997+08:00",
+      "log": "artifacts\\final\\unit.log",
+      "log_sha256": "ed6c991c9fe8671521cfaa1478eeddf3023a3109f3f210b1126b8194fb80f8ab"
+    },
+    {
+      "id": "opa",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T13:59:13.856343+08:00",
+      "completed_at": "2026-10-22T13:59:13.940793+08:00",
+      "log": "artifacts\\final\\opa.log",
+      "log_sha256": "7591844f96d8a2f214b2928a418014d1594e4804b2349e211c8171beb74ba399"
+    },
+    {
+      "id": "dependencies",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T13:59:13.94192+08:00",
+      "completed_at": "2026-10-22T13:59:17.219274+08:00",
+      "log": "artifacts\\final\\dependencies.log",
+      "log_sha256": "6721c9f4fb18a59863160935538b8e6a2d0e58d23bbfd856af6374ae1a31c679"
+    },
+    {
+      "id": "p0-services",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T13:59:17.220496+08:00",
+      "completed_at": "2026-10-22T13:59:27.916963+08:00",
+      "log": "artifacts\\final\\p0-services.log",
+      "log_sha256": "5b8a268812f199954a95837b411efa45f4f8455a95202f223e54b631aca23a0d"
+    },
+    {
+      "id": "p0",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T13:59:27.917829+08:00",
+      "completed_at": "2026-10-22T13:59:29.394402+08:00",
+      "log": "artifacts\\final\\p0.log",
+      "log_sha256": "2297b93060bded13c7c45b6449cd42388d69cd5e7896a983c64348455f6889bb"
+    },
+    {
+      "id": "p1",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T13:59:29.395463+08:00",
+      "completed_at": "2026-10-22T13:59:49.993634+08:00",
+      "log": "artifacts\\final\\p1.log",
+      "log_sha256": "8bba2fd20cbd3854bb041405af08f18c7663185941095548ea763ca34f29f2e1"
+    },
+    {
+      "id": "p2",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T13:59:49.994818+08:00",
+      "completed_at": "2026-10-22T14:00:51.8348+08:00",
+      "log": "artifacts\\final\\p2.log",
+      "log_sha256": "ee9cea1bf7fd715f9532cc435c2040f7a7abe0ddb51525b573acfd82ebfb4bb5"
+    },
+    {
+      "id": "p3-before",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T14:00:51.835929+08:00",
+      "completed_at": "2026-10-22T14:02:56.706618+08:00",
+      "log": "artifacts\\final\\p3-before.log",
+      "log_sha256": "cc7bfbdb5c8c93a1a4b82b8ec592f08f3f095a97a04567c9e64242ea6907ec17"
+    },
+    {
+      "id": "p3-after",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T14:02:56.707998+08:00",
+      "completed_at": "2026-10-22T14:05:01.502578+08:00",
+      "log": "artifacts\\final\\p3-after.log",
+      "log_sha256": "c9ecac6be5ec1275b06406eb3833522873a51d1054fa6cfe4f238d371c0e5264"
+    },
+    {
+      "id": "p3-gate",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T14:05:01.503883+08:00",
+      "completed_at": "2026-10-22T14:05:17.92478+08:00",
+      "log": "artifacts\\final\\p3-gate.log",
+      "log_sha256": "317da2cc43df50a23662f497d3fbd2c3c1ba9630dada19f5679969001d2b49a4"
+    },
+    {
+      "id": "p4",
+      "status": "PASS",
+      "exit_code": 0,
+      "started_at": "2026-10-22T14:05:17.926106+08:00",
+      "completed_at": "2026-10-22T14:07:20.341647+08:00",
+      "log": "artifacts\\final\\p4.log",
+      "log_sha256": "3fe49ff356abbf3f43e2fe05af8c6e9396fac1c2b10b692860b78dc127916bf5"
+    }
+  ],
+  "publication_projection": {
+    "original_sha256": "80212f27ab7784939d67b6156badb2ba33e4526d91012563a96cb22933108615",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

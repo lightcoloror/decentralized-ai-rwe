@@ -1,0 +1,222 @@
+{
+  "P4": "PASS",
+  "G2": "NOT_RUN",
+  "run_id": "SYN-P4-ui-69180ffb",
+  "generated_at": "2026-10-22T14:05:18.058149+08:00",
+  "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "checks": [
+    {
+      "id": "page_identity",
+      "status": "PASS"
+    },
+    {
+      "id": "not_blank_and_no_overlay",
+      "status": "PASS"
+    },
+    {
+      "id": "knowledge_and_discovery_not_data_bypasses",
+      "status": "PASS"
+    },
+    {
+      "id": "unsupported_not_silently_substituted",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_1",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_2",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_3",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_4",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_5",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_6",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_7",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_8",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_9",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_10",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_11",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_12",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_13",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_14",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_15",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_16",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_17",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_18",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_19",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_20",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_21",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_22",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_23",
+      "status": "PASS"
+    },
+    {
+      "id": "visible_native_import_24",
+      "status": "PASS"
+    },
+    {
+      "id": "data_owner_can_also_research",
+      "status": "PASS"
+    },
+    {
+      "id": "source_rows_visible_to_owner",
+      "status": "PASS"
+    },
+    {
+      "id": "fixture_unconfirmed_visible",
+      "status": "PASS"
+    },
+    {
+      "id": "questions-desktop_no_horizontal_overflow",
+      "status": "PASS"
+    },
+    {
+      "id": "no_response_separate",
+      "status": "PASS"
+    },
+    {
+      "id": "ready_visible",
+      "status": "PASS"
+    },
+    {
+      "id": "quarantined_no_value",
+      "status": "PASS"
+    },
+    {
+      "id": "reviewer_only_aggregate",
+      "status": "PASS"
+    },
+    {
+      "id": "explicit_permit_renewal_same_release_new_revision",
+      "status": "PASS"
+    },
+    {
+      "id": "task-release-desktop_no_horizontal_overflow",
+      "status": "PASS"
+    },
+    {
+      "id": "independent_received_answer",
+      "status": "PASS"
+    },
+    {
+      "id": "ack_visible",
+      "status": "PASS"
+    },
+    {
+      "id": "received-desktop_no_horizontal_overflow",
+      "status": "PASS"
+    },
+    {
+      "id": "received-mobile_no_horizontal_overflow",
+      "status": "PASS"
+    },
+    {
+      "id": "protocol_and_summary_actual_materials_received",
+      "status": "PASS"
+    },
+    {
+      "id": "truthful_revoke_visible",
+      "status": "PASS"
+    },
+    {
+      "id": "no_page_runtime_errors",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    ".runtime\\SYN-P4-ui-69180ffb\\questions-desktop.png",
+    ".runtime\\SYN-P4-ui-69180ffb\\task-release-desktop.png",
+    ".runtime\\SYN-P4-ui-69180ffb\\received-desktop.png",
+    ".runtime\\SYN-P4-ui-69180ffb\\received-mobile.png"
+  ],
+  "browser_version": "155.0.4283.62",
+  "ui_received_file": ".runtime\\SYN-P4-ui-69180ffb\\actual-ui-received.json",
+  "delivery_id": "DEL-8037e312b31553888564af9d0b5e599a",
+  "result_hash": "178cebb4d8fd2aabc46d55a36d9cd06f39cf749e5f378c21785047d8c4071327",
+  "browser_fallback": "Browser plugin not available; locked Playwright with installed Edge",
+  "viewports": [
+    "1280x800",
+    "390x844"
+  ],
+  "real_ai": "NOT_RUN",
+  "fixture_ai": "PASS",
+  "all_business_mutations": "visible UI controls using the same public APIs; no direct database edits",
+  "stop": {
+    "even": "STOPPED",
+    "odd": "STOPPED",
+    "app": "STOPPED",
+    "opa": "STOPPED",
+    "keycloak": "STOPPED"
+  },
+  "completed_at": "2026-10-22T14:07:20.272558+08:00",
+  "publication_projection": {
+    "original_sha256": "3738267e0773f5eb0b33028ec0eebe20375abfaf29033d8dcec2805bb7b369a4",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

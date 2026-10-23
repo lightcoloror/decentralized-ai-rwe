@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-10-22T13:59:29.354723+08:00",
+  "actor": "Codex",
+  "python_executable": "<ORIGINAL_LOCAL_PATH>",
+  "python_version": "3.13.5",
+  "python_prefix": "<ORIGINAL_LOCAL_PATH>",
+  "scope": "P0 foundation, not G1/G2 acceptance",
+  "tests": [
+    {
+      "id": "test_bootstrap.BootstrapTests.test_dependency_failure_never_launches",
+      "status": "PASS"
+    },
+    {
+      "id": "test_bootstrap.BootstrapTests.test_missing_config_never_launches",
+      "status": "PASS"
+    },
+    {
+      "id": "test_capabilities.CapabilityTests.test_guards_keep_strict_nature_and_json",
+      "status": "PASS"
+    },
+    {
+      "id": "test_capabilities.CapabilityTests.test_native_core_loads_without_optional_modules",
+      "status": "PASS"
+    },
+    {
+      "id": "test_capabilities.CapabilityTests.test_optional_capabilities_fail_closed",
+      "status": "PASS"
+    },
+    {
+      "id": "test_dependencies.DependencyTests.test_absent_or_empty_lock_fails",
+      "status": "PASS"
+    },
+    {
+      "id": "test_dependencies.DependencyTests.test_changed_wheel_fails",
+      "status": "PASS"
+    },
+    {
+      "id": "test_dependencies.DependencyTests.test_path_escape_fails_before_read",
+      "status": "PASS"
+    },
+    {
+      "id": "test_health.HealthTests.test_boot_proof_is_bound_to_role_run_and_process",
+      "status": "PASS"
+    },
+    {
+      "id": "test_health.HealthTests.test_fake_native_header_and_key_are_not_identity",
+      "status": "PASS"
+    },
+    {
+      "id": "test_health.HealthTests.test_native_upload_and_docs_routes_are_absent",
+      "status": "PASS"
+    },
+    {
+      "id": "test_isolation.IsolationTests.test_exact_ipv4_or_mapped_loopback_listener_only",
+      "status": "PASS"
+    },
+    {
+      "id": "test_isolation.IsolationTests.test_invalid_types_fail_as_configuration_errors",
+      "status": "PASS"
+    },
+    {
+      "id": "test_isolation.IsolationTests.test_missing_fields_fail_closed",
+      "status": "PASS"
+    },
+    {
+      "id": "test_isolation.IsolationTests.test_port_conflict",
+      "status": "PASS"
+    },
+    {
+      "id": "test_isolation.IsolationTests.test_real_defaults_rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "test_isolation.IsolationTests.test_traversal_rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "test_isolation.IsolationTests.test_valid_explicit_configuration",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_ambient_application_secrets_not_inherited",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_concurrent_launch_has_one_owner",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_live_duplicate_is_not_launched",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_missing_marker_does_not_scan_or_kill_ports",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_owned_child_only",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_owned_tree_excludes_unrelated_live_process",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_process_name_cannot_escape_ledger",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_real_junction_is_denied",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_reused_pid_not_stopped",
+      "status": "PASS"
+    },
+    {
+      "id": "test_lifecycle.LifecycleTests.test_windows_batch_platform_is_explicit",
+      "status": "PASS"
+    },
+    {
+      "id": "test_source_contract.SourceContractTests.test_all_pinned_blobs_match",
+      "status": "PASS"
+    },
+    {
+      "id": "test_source_contract.SourceContractTests.test_guard_and_time_source_retained",
+      "status": "PASS"
+    },
+    {
+      "id": "test_source_contract.SourceContractTests.test_real_runtime_is_not_vendored",
+      "status": "PASS"
+    }
+  ],
+  "preflight": {
+    "status": "PASS",
+    "checks": {
+      "source_verified": true,
+      "private_python": true,
+      "python_lock": true,
+      "keycloak": true,
+      "opa": true,
+      "java": true,
+      "disk_headroom": true,
+      "wheel_integrity": true,
+      "binary_integrity": true,
+      "build_integrity": true
+    },
+    "integrity": {
+      "wheel_integrity": {
+        "verified": 32,
+        "ok": true
+      },
+      "binary_integrity": {
+        "verified": 506,
+        "ok": true
+      }
+    },
+    "ports_available": {
+      "18800": true,
+      "18801": true,
+      "18802": true,
+      "18810": true,
+      "18811": true
+    },
+    "synthetic_only": true,
+    "runtime_acceptance": false
+  },
+  "P0": "PASS",
+  "service_proof_current": true,
+  "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "later_stages": "See separate stage receipts; not evaluated here",
+  "source_verified_files": 114,
+  "existing_ptds_modified": false,
+  "real_data_used": false,
+  "clinical_validation": false,
+  "production_ready": false,
+  "application_services_started": true,
+  "application_service_stop": {
+    "even": "STOPPED",
+    "odd": "STOPPED",
+    "app": "STOPPED",
+    "opa": "STOPPED",
+    "keycloak": "STOPPED"
+  },
+  "test_helper_processes_started_and_stopped": true,
+  "test_output": "test_dependency_failure_never_launches (test_bootstrap.BootstrapTests.test_dependency_failure_never_launches) ... ok\ntest_missing_config_never_launches (test_bootstrap.BootstrapTests.test_missing_config_never_launches) ... ok\ntest_guards_keep_strict_nature_and_json (test_capabilities.CapabilityTests.test_guards_keep_strict_nature_and_json) ... ok\ntest_native_core_loads_without_optional_modules (test_capabilities.CapabilityTests.test_native_core_loads_without_optional_modules) ... ok\ntest_optional_capabilities_fail_closed (test_capabilities.CapabilityTests.test_optional_capabilities_fail_closed) ... ok\ntest_absent_or_empty_lock_fails (test_dependencies.DependencyTests.test_absent_or_empty_lock_fails) ... ok\ntest_changed_wheel_fails (test_dependencies.DependencyTests.test_changed_wheel_fails) ... ok\ntest_path_escape_fails_before_read (test_dependencies.DependencyTests.test_path_escape_fails_before_read) ... ok\ntest_boot_proof_is_bound_to_role_run_and_process (test_health.HealthTests.test_boot_proof_is_bound_to_role_run_and_process) ... ok\ntest_fake_native_header_and_key_are_not_identity (test_health.HealthTests.test_fake_native_header_and_key_are_not_identity) ... ok\ntest_native_upload_and_docs_routes_are_absent (test_health.HealthTests.test_native_upload_and_docs_routes_are_absent) ... ok\ntest_exact_ipv4_or_mapped_loopback_listener_only (test_isolation.IsolationTests.test_exact_ipv4_or_mapped_loopback_listener_only) ... ok\ntest_invalid_types_fail_as_configuration_errors (test_isolation.IsolationTests.test_invalid_types_fail_as_configuration_errors) ... ok\ntest_missing_fields_fail_closed (test_isolation.IsolationTests.test_missing_fields_fail_closed) ... ok\ntest_port_conflict (test_isolation.IsolationTests.test_port_conflict) ... ok\ntest_real_defaults_rejected (test_isolation.IsolationTests.test_real_defaults_rejected) ... ok\ntest_traversal_rejected (test_isolation.IsolationTests.test_traversal_rejected) ... ok\ntest_valid_explicit_configuration (test_isolation.IsolationTests.test_valid_explicit_configuration) ... ok\ntest_ambient_application_secrets_not_inherited (test_lifecycle.LifecycleTests.test_ambient_application_secrets_not_inherited) ... ok\ntest_concurrent_launch_has_one_owner (test_lifecycle.LifecycleTests.test_concurrent_launch_has_one_owner) ... ok\ntest_live_duplicate_is_not_launched (test_lifecycle.LifecycleTests.test_live_duplicate_is_not_launched) ... ok\ntest_missing_marker_does_not_scan_or_kill_ports (test_lifecycle.LifecycleTests.test_missing_marker_does_not_scan_or_kill_ports) ... ok\ntest_owned_child_only (test_lifecycle.LifecycleTests.test_owned_child_only) ... ok\ntest_owned_tree_excludes_unrelated_live_process (test_lifecycle.LifecycleTests.test_owned_tree_excludes_unrelated_live_process) ... ok\ntest_process_name_cannot_escape_ledger (test_lifecycle.LifecycleTests.test_process_name_cannot_escape_ledger) ... ok\ntest_real_junction_is_denied (test_lifecycle.LifecycleTests.test_real_junction_is_denied) ... ok\ntest_reused_pid_not_stopped (test_lifecycle.LifecycleTests.test_reused_pid_not_stopped) ... ok\ntest_windows_batch_platform_is_explicit (test_lifecycle.LifecycleTests.test_windows_batch_platform_is_explicit) ... ok\ntest_all_pinned_blobs_match (test_source_contract.SourceContractTests.test_all_pinned_blobs_match) ... ok\ntest_guard_and_time_source_retained (test_source_contract.SourceContractTests.test_guard_and_time_source_retained) ... ok\ntest_real_runtime_is_not_vendored (test_source_contract.SourceContractTests.test_real_runtime_is_not_vendored) ... ok\n\n----------------------------------------------------------------------\nRan 31 tests in 0.442s\n\nOK\n",
+  "publication_projection": {
+    "original_sha256": "e8c4525a92239d6c7c06dda35a99da88af5c32561421396dae6e95e4924909cc",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

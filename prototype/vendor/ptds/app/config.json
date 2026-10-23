@@ -1,0 +1,30 @@
+{
+  "starling": {
+    "enabled": false
+  },
+  "macos_notify": false,
+  "band_bridge": false,
+  "phone_tail": {
+    "enabled": false
+  },
+  "state_report_phone": {
+    "enabled": false
+  },
+  "instances": [
+    {
+      "key": "DEMO",
+      "id": "synthetic-demo",
+      "kind": "DEMO",
+      "name": "小禾 · 完全合成演示",
+      "tz": "Asia/Shanghai",
+      "accept": [
+        "SYNTHETIC"
+      ],
+      "default_nature": "SYNTHETIC",
+      "cards": [
+        "SJIA_FOCUS"
+      ],
+      "replay": false
+    }
+  ]
+}

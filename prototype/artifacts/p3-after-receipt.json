@@ -1,0 +1,354 @@
+{
+  "core_flow": "PASS",
+  "P3": "PARTIAL",
+  "scenario": "after",
+  "run_id": "SYN-P3-after-ce8bc4db",
+  "generated_at": "2026-10-22T14:02:56.779887+08:00",
+  "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "checks": [
+    {
+      "id": "old_realm_token_rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_01",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_02",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_03",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_04",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_05",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_06",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_07",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_08",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_09",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_10",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_11",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_12",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_13",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_14",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_15",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_16",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_17",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_18",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_19",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_20",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_21",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_22",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_23",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_24",
+      "status": "PASS"
+    },
+    {
+      "id": "real_resource_without_consent_waits",
+      "status": "PASS"
+    },
+    {
+      "id": "F_21_revoked_before_new_version",
+      "status": "PASS"
+    },
+    {
+      "id": "F_22_revoked_before_new_version",
+      "status": "PASS"
+    },
+    {
+      "id": "F_23_revoked_before_new_version",
+      "status": "PASS"
+    },
+    {
+      "id": "F_24_revoked_before_new_version",
+      "status": "PASS"
+    },
+    {
+      "id": "all_node_authorities_freeze_ready",
+      "status": "PASS"
+    },
+    {
+      "id": "repeat_run_same_receipt",
+      "status": "PASS"
+    },
+    {
+      "id": "actual_result_quarantined",
+      "status": "PASS"
+    },
+    {
+      "id": "status_does_not_leak_aggregate",
+      "status": "PASS"
+    },
+    {
+      "id": "review_only_aggregate_no_detail",
+      "status": "PASS"
+    },
+    {
+      "id": "prepared_response_has_no_private_result",
+      "status": "PASS"
+    },
+    {
+      "id": "receipt_not_claimed_before_ack",
+      "status": "PASS"
+    },
+    {
+      "id": "independent_count_and_exact_decimal_sum",
+      "status": "PASS"
+    },
+    {
+      "id": "independent_mean_error_le_1e9",
+      "status": "PASS"
+    },
+    {
+      "id": "actual_received_content_matches_ledger",
+      "status": "PASS"
+    },
+    {
+      "id": "real_executor_pid_odd",
+      "status": "PASS"
+    },
+    {
+      "id": "real_executor_pid_even",
+      "status": "PASS"
+    },
+    {
+      "id": "two_distinct_execution_processes",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_01",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_02",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_03",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_04",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_05",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_06",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_07",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_08",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_09",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_10",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_11",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_12",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_13",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_14",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_15",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_16",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_17",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_18",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_19",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_20",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_21",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_22",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_23",
+      "status": "PASS"
+    },
+    {
+      "id": "minimal_research_reads_24",
+      "status": "PASS"
+    },
+    {
+      "id": "browser_no_page_errors",
+      "status": "PASS"
+    },
+    {
+      "id": "materials_received_with_result",
+      "status": "PASS"
+    },
+    {
+      "id": "first_shutdown_confirmed",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_preserves_ack_and_content",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_preserves_local_revocation",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_preserves_native_records",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_reconciles_committed_task",
+      "status": "PASS"
+    },
+    {
+      "id": "owned_node_stop",
+      "status": "PASS"
+    },
+    {
+      "id": "owned_identity_stop",
+      "status": "PASS"
+    },
+    {
+      "id": "offline_identity_and_node_fail_closed",
+      "status": "PASS"
+    }
+  ],
+  "G2": "NOT_RUN",
+  "ui": "P4_NOT_RUN",
+  "real_ai": "NOT_RUN",
+  "task_id": "TASK-d94ba5536ba85cc5b274e49bd6b5c0f7",
+  "delivery_id": "DEL-9bd69d065c1b53e98255427bd133ce14",
+  "actual_received": {
+    "mean": "68.5",
+    "schema_id": "subject-mean-result/1",
+    "subject_count": 8,
+    "subject_sum": "548.0",
+    "unit": "U/L"
+  },
+  "source_nodes": 24,
+  "source_observations": 144,
+  "execution_pids": [
+    54392,
+    93920
+  ],
+  "received_file": ".runtime\\SYN-P3-after-ce8bc4db\\simulated-audience\\DEL-9bd69d065c1b53e98255427bd133ce14.json",
+  "isolated_audience_subject": "27b2784d-5929-5bdd-916c-567f82d95b27",
+  "browser_version": "155.0.4283.62",
+  "stop": {
+    "even": "STOPPED",
+    "odd": "STOPPED",
+    "app": "STOPPED",
+    "opa": "STOPPED",
+    "keycloak": "STOPPED"
+  },
+  "completed_at": "2026-10-22T14:05:01.457468+08:00",
+  "publication_projection": {
+    "original_sha256": "052c8cfbc039d802990e34e65b782cab98ae712e82ea28cd7e739f38235c82b9",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

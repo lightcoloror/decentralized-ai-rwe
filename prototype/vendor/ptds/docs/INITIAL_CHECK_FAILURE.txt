@@ -1,0 +1,2 @@
+First isolated check failed at CSV request ID validation: REQUEST_INVALID invalid CSV confirmation identifier. Test harness used R04- prefix instead of required CSV- prefix. No production state affected. Fixed harness only; source unchanged.
+Second check used nonexistent timeline nature field. Actual public projection uses source_kind/trust_tier. Harness corrected to verify both SYNTHETIC. Product source unchanged.

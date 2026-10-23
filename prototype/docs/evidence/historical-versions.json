@@ -1,0 +1,46 @@
+{
+  "ptds_commit": "822f94a70b3a406b6754d63cd6c7a132d9a44e10",
+  "adapter_build_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "python": {
+    "prefix": "<ORIGINAL_LOCAL_PATH>",
+    "python": "3.13.5",
+    "packages": {
+      "fastapi": "0.138.2",
+      "uvicorn": "0.34.0",
+      "pydantic": "2.13.4",
+      "httpx": "0.28.1",
+      "Authlib": "1.9.1",
+      "pytest": "9.0.3",
+      "playwright": "1.54.0",
+      "tzdata": "2025.2",
+      "psutil": "7.0.0"
+    }
+  },
+  "java": {
+    "version": "openjdk 21.0.8 2025-07-15 LTS\nOpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)",
+    "executable_sha256": "8853c818fd84d27656b4ce1cc97371e9542e83540899b000a91b0770be40421b"
+  },
+  "opa": {
+    "version": "Version: 1.21.3\nBuild Commit: fa9da828ec764aed7ff0ddb0ea12316edde9a8c9-dirty\nBuild Timestamp: 2026-10-19T21:15:59Z\nBuild Hostname: \nGo Version: go1.27.2\nPlatform: windows/amd64\nRego Version: v1\nWebAssembly: available",
+    "actual_eval": true
+  },
+  "keycloak": {
+    "version": "\"Appending additional Java properties to JAVA_OPTS\"\nKeycloak 26.8.1\nJVM: 21.0.8 (Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.8+9-LTS)\nOS: Windows 11 10.0 amd64",
+    "java_home": "<ORIGINAL_LOCAL_PATH> Files/Eclipse Adoptium/jdk-21.0.8.9-hotspot",
+    "oidc_flow_tested": false
+  },
+  "locks": {
+    "ptds-source.lock.json": "300cb16860185f1704838507ed3c635066d9f07469795404fef2dbe6bc5fd897",
+    "python-wheels.lock.json": "1a5d591bede18b70f70f93b00c2fd67a167f4be1760c1e0644ffc95563544a7a",
+    "binary-lock.json": "0e93b354cdaa5d6a41f898278596b400fd325b833e31db260e4c79785bab3ad2"
+  },
+  "scope": "G2 local synthetic only",
+  "build_lock_sha256": "8999f23cfe9ead2ce7b3382cefde9fc299c5ff18cb83c5aee94bfecc288372db",
+  "publication_projection": {
+    "original_sha256": "a0f92cf81d6c397b7335abe2a628dec98ff082b95188cf298ed94dba0a298394",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

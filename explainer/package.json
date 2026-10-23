@@ -1,0 +1,10 @@
+{
+  "name": "decentralized-ai-rwe-explainer",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Offline interactive explanation; third-party libraries retain their own licenses",
+  "scripts": { "build": "node build.cjs", "test": "node verify.cjs" },
+  "dependencies": { "@xyflow/react": "12.11.2", "react": "18.3.1", "react-dom": "18.3.1" },
+  "devDependencies": { "esbuild": "0.25.12", "playwright": "1.62.1" }
+}

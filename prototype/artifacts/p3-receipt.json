@@ -1,0 +1,32 @@
+{
+  "P3": "PASS",
+  "generated_at": "2026-10-22T14:05:17.858351+08:00",
+  "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "actual_flow_receipts": [
+    {
+      "path": "p3-before-receipt.json",
+      "sha256": "0698a45db3ba50fddb63f9a5ea09161e4208d70b02b4f5030550c3f49cd1c137",
+      "runtime": "SYN-P3-before-d4334f82",
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    },
+    {
+      "path": "p3-after-receipt.json",
+      "sha256": "052c8cfbc039d802990e34e65b782cab98ae712e82ea28cd7e739f38235c82b9",
+      "runtime": "SYN-P3-after-ce8bc4db",
+      "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53"
+    }
+  ],
+  "fault_test_mode": "deterministic component tests with injected clocks, resource/permission outage doubles and real native storage; not all are live fault injection",
+  "component_tests": "artifacts\\p3-component-tests.xml",
+  "component_exit_code": 0,
+  "G2": "NOT_RUN",
+  "P4": "NOT_RUN",
+  "P5": "NOT_RUN",
+  "publication_projection": {
+    "original_sha256": "ae9fc634c474e8fb8534d7101a6d3f31148a364ffe5ab9fec7f887076ecb639e",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

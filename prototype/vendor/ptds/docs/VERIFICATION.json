@@ -1,0 +1,53 @@
+{
+  "python": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "tests": [
+    {
+      "check": "fresh instance has zero observations",
+      "result": "PASS"
+    },
+    {
+      "check": "synthetic CSV 01-小禾-合成随访-2026-10-12.csv",
+      "result": "PASS"
+    },
+    {
+      "check": "synthetic CSV 02-小禾-合成随访-2026-10-15.csv",
+      "result": "PASS"
+    },
+    {
+      "check": "synthetic CSV 03-小禾-合成随访-2026-10-16.csv",
+      "result": "PASS"
+    },
+    {
+      "check": "render product with current isolated state",
+      "result": "PASS"
+    },
+    {
+      "check": "stored source and trust are SYNTHETIC",
+      "result": "PASS"
+    },
+    {
+      "check": "same root reopen preserves exact 72 observations",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated HTTP health",
+      "result": "PASS"
+    },
+    {
+      "check": "HTTP product page returns 200",
+      "result": "PASS"
+    }
+  ],
+  "limitations": [
+    "Not independent acceptance",
+    "No browser interaction test",
+    "No real device or local AI test",
+    "Not deployed to GitHub or ModelScope",
+    "No patient data accessed"
+  ],
+  "fixture_sha256": {
+    "01-小禾-合成随访-2026-10-12.csv": "d54878ea63f3f74e04ca84b2e6585bc8b42a6a280c1fd50aa2a184dfd7dd5bf8",
+    "02-小禾-合成随访-2026-10-15.csv": "91f53f8a5042e70d599580a9e61183893dce12dabcf80d3b008b4be9f8a92784",
+    "03-小禾-合成随访-2026-10-16.csv": "b1f41fc84df4c0bff0c152ec2251e525e4ffc146977bfdb9f3be64441aaad1ca"
+  }
+}

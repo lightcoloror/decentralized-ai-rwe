@@ -1,0 +1,40 @@
+# Private runtime and local dependencies
+**/.venv/
+**/venv/
+**/node_modules/
+**/.runtime/
+**/.tools/
+**/.cache/
+**/.tmp/
+**/__pycache__/
+**/.pytest_cache/
+**/PTDS-data/
+**/.env
+**/.env.*
+!**/.env.example
+*.pyc
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.pem
+*.key
+*.whl
+*.exe
+*.dll
+*.jar
+*.zip
+**/*credentials*.json
+**/build.lock.json
+**/binaries.lock.json
+**/versions.lock.json
+prototype/config.synthetic.json
+# New runtime receipts require explicit sanitized publication review.
+prototype/artifacts/*
+!prototype/artifacts/*receipt.json
+# Generated test screenshots: publish only selected simulated previews.
+explainer/*.png
+explainer/out/
+.DS_Store
+Thumbs.db

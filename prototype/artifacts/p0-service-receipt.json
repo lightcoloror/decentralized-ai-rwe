@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-10-22T13:59:17.284936+08:00",
+  "status": "PASS",
+  "scope": "P0 temporary process and component compatibility only",
+  "real_data_used": false,
+  "research_flow_tested": false,
+  "synthetic_only": true,
+  "application_services_started": true,
+  "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "config_digest": "868ee7c376bbc154102347f717ebd83d17ab5bfd2b0297d8fe9ef2c7cfbea496",
+  "stack": {
+    "status": "STARTED",
+    "stage": "P0",
+    "roles": [
+      "app",
+      "odd",
+      "even"
+    ],
+    "run_id": "SYN-demo",
+    "data_seeded": false
+  },
+  "dependency_receipt_digest": "6721c9f4fb18a59863160935538b8e6a2d0e58d23bbfd856af6374ae1a31c679",
+  "observed_listeners": [
+    {
+      "role": "app",
+      "host": "127.0.0.1",
+      "port": 18800,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "odd",
+      "host": "127.0.0.1",
+      "port": 18810,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "even",
+      "host": "127.0.0.1",
+      "port": 18811,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "opa",
+      "host": "127.0.0.1",
+      "port": 18802,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "keycloak",
+      "host": "127.0.0.1",
+      "port": 18801,
+      "canonical_host": "127.0.0.1"
+    }
+  ],
+  "listeners": [
+    {
+      "role": "app",
+      "host": "127.0.0.1",
+      "port": 18800,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "odd",
+      "host": "127.0.0.1",
+      "port": 18810,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "even",
+      "host": "127.0.0.1",
+      "port": 18811,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "opa",
+      "host": "127.0.0.1",
+      "port": 18802,
+      "canonical_host": "127.0.0.1"
+    },
+    {
+      "role": "keycloak",
+      "host": "127.0.0.1",
+      "port": 18801,
+      "canonical_host": "127.0.0.1"
+    }
+  ],
+  "keycloak_discovery": {
+    "issuer": "http://127.0.0.1:18801/realms/master",
+    "checked": true,
+    "login_flow_tested": false
+  },
+  "stop": {
+    "even": "STOPPED",
+    "odd": "STOPPED",
+    "app": "STOPPED",
+    "opa": "STOPPED",
+    "keycloak": "STOPPED"
+  },
+  "completed_at": "2026-10-22T13:59:27.888718+08:00",
+  "publication_projection": {
+    "original_sha256": "011d848e467b008d67ac3f6e48dd0f99c67db2cc13fe9bb97a6b0919951ce8ef",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

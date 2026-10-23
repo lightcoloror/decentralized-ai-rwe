@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "scope": "P2 browser identity only; no consent acceptance",
+  "generated_at": "2026-10-22T12:52:07.627631+08:00",
+  "run_id": "SYN-identity-integration-9648f9fb",
+  "code_digest": "a70ae6356a16cdf1e1d6fec4fceb2e5274800fcef517665bf15f821fc4d12ca0",
+  "browser_route": "Browser plugin not available",
+  "checks": [
+    {
+      "id": "form_visible_p01",
+      "status": "PASS"
+    },
+    {
+      "id": "real_browser_login_p01",
+      "status": "PASS"
+    },
+    {
+      "id": "form_visible_researcher",
+      "status": "PASS"
+    },
+    {
+      "id": "real_browser_login_researcher",
+      "status": "PASS"
+    },
+    {
+      "id": "form_visible_resource",
+      "status": "PASS"
+    },
+    {
+      "id": "real_browser_login_resource",
+      "status": "PASS"
+    },
+    {
+      "id": "form_visible_reviewer",
+      "status": "PASS"
+    },
+    {
+      "id": "real_browser_login_reviewer",
+      "status": "PASS"
+    },
+    {
+      "id": "independent_subjects",
+      "status": "PASS"
+    },
+    {
+      "id": "csrf_rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "real_browser_logout",
+      "status": "PASS"
+    },
+    {
+      "id": "logged_out_denied",
+      "status": "PASS"
+    },
+    {
+      "id": "other_session_survives",
+      "status": "PASS"
+    },
+    {
+      "id": "no_page_errors",
+      "status": "PASS"
+    }
+  ],
+  "console_errors": [],
+  "browser_version": "155.0.4283.62",
+  "login_page_title": "Sign in to rwe-syn-identity-integration-9648f9fb",
+  "cookie_metadata": [
+    {
+      "name": "AUTH_SESSION_ID",
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KC_AUTH_SESSION_HASH",
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KC_RESTART",
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rwe-flow",
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "stop": {
+    "even": "STOPPED",
+    "odd": "STOPPED",
+    "app": "STOPPED",
+    "opa": "STOPPED",
+    "keycloak": "STOPPED"
+  },
+  "completed_at": "2026-10-22T12:52:35.405143+08:00",
+  "publication_projection": {
+    "original_sha256": "21830de7fc72d802e76badae5c7a3130079e442ca8d7d902c5928ba1bab3b61f",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

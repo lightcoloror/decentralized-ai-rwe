@@ -1,0 +1,9 @@
+runtime-data/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.sqlite*
+*.db
+*.pem
+*.key

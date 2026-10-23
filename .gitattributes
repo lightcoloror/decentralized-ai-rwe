@@ -1,0 +1,2 @@
+# Preserve frozen byte-level source and upstream Git-blob checks across platforms.
+* -text

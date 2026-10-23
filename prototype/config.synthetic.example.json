@@ -1,0 +1,20 @@
+{
+  "schema_version": "rwe-lab/0.2",
+  "synthetic_only": true,
+  "run_id": "SYN-demo",
+  "runtime_root": "<ABSOLUTE_PROJECT_DIRECTORY>/.runtime/SYN-demo",
+  "instance_prefix": "SYN",
+  "host": "127.0.0.1",
+  "ports": {
+    "app": 18800,
+    "identity": 18801,
+    "policy": 18802,
+    "odd": 18810,
+    "even": 18811
+  },
+  "capabilities": [
+    "csv",
+    "provenance",
+    "research"
+  ]
+}

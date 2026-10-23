@@ -1,0 +1,15 @@
+Decentralized AI-assisted Real-World Research Network
+Copyright 2026 lightcoloror and project contributors
+
+Original project code and original documentation are licensed under the Apache
+License, Version 2.0. Third-party works retain their respective licenses and
+attributions; this notice does not relicense them.
+
+This distribution contains a pinned PTDS source snapshot and an offline
+interactive explainer bundling React, React Flow and their dependencies.
+See THIRD_PARTY_NOTICES.md, prototype/vendor/ptds/THIRD_PARTY_NOTICES.md,
+and explainer/THIRD_PARTY_LICENSES.json for origins and retained notices.
+
+Referenced research publications and third-party external content are not
+relicensed by this project. Software licensing does not grant access to any
+person's research data.

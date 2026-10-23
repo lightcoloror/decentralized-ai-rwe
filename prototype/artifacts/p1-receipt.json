@@ -1,0 +1,461 @@
+{
+  "stage": "P1",
+  "G1": "PASS",
+  "generated_at": "2026-10-22T13:59:38.741391+08:00",
+  "code_digest": "38a1ebb36e73a8fd846636803538b6934a654b3d9733d1507265f8cd9d48ce53",
+  "run_id": "SYN-G1-668cfefa1aad",
+  "synthetic_only": true,
+  "ptds_commit": "822f94a70b3a406b6754d63cd6c7a132d9a44e10",
+  "tests_run": 15,
+  "unit_status": "PASS",
+  "unit_output": "test_comparator_is_not_a_numeric_point_value (test_ptds_node.PTDSNodeTests.test_comparator_is_not_a_numeric_point_value) ... ok\ntest_concurrent_same_request_has_one_native_commit (test_ptds_node.PTDSNodeTests.test_concurrent_same_request_has_one_native_commit) ... ok\ntest_late_missing_record_does_not_cross_cutoff (test_ptds_node.PTDSNodeTests.test_late_missing_record_does_not_cross_cutoff) ... ok\ntest_later_correction_and_retraction_do_not_rewrite_as_known (test_ptds_node.PTDSNodeTests.test_later_correction_and_retraction_do_not_rewrite_as_known) ... ok\ntest_missing_availability_is_not_guessed (test_ptds_node.PTDSNodeTests.test_missing_availability_is_not_guessed) ... ok\ntest_native_six_rows_reopen_and_idempotency (test_ptds_node.PTDSNodeTests.test_native_six_rows_reopen_and_idempotency) ... ok\ntest_real_nature_replay_and_ambiguous_time_rejected (test_ptds_node.PTDSNodeTests.test_real_nature_replay_and_ambiguous_time_rejected) ... ok\ntest_source_reference_resolves_to_exact_fixture_bytes (test_ptds_node.PTDSNodeTests.test_source_reference_resolves_to_exact_fixture_bytes) ... ok\ntest_unknown_digest_and_other_person_fixture_rejected (test_ptds_node.PTDSNodeTests.test_unknown_digest_and_other_person_fixture_rejected) ... ok\ntest_unknown_unit_and_future_rejected_before_native_save (test_ptds_node.PTDSNodeTests.test_unknown_unit_and_future_rejected_before_native_save) ... ok\ntest_actual_import_view_and_no_path_input (test_gateway.GatewayTests.test_actual_import_view_and_no_path_input) ... ok\ntest_cross_domain_and_browser_requests_rejected (test_gateway.GatewayTests.test_cross_domain_and_browser_requests_rejected) ... ok\ntest_limits_strict_json_and_no_error_echo (test_gateway.GatewayTests.test_limits_strict_json_and_no_error_echo) ... ok\ntest_slow_body_times_out_without_node_creation (test_gateway.GatewayTests.test_slow_body_times_out_without_node_creation) ... ok\ntest_wrong_or_legacy_credentials_no_read_or_creation (test_gateway.GatewayTests.test_wrong_or_legacy_credentials_no_read_or_creation) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 9.208s\n\nOK\n",
+  "research_authorization": "NOT_IMPLEMENTED_P1_LAB_ONLY",
+  "checks": [
+    {
+      "id": "fresh_nodes_empty",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_01",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_02",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_03",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_04",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_05",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_06",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_07",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_08",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_09",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_10",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_11",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_12",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_13",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_14",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_15",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_16",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_17",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_18",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_19",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_20",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_21",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_22",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_23",
+      "status": "PASS"
+    },
+    {
+      "id": "native_import_24",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_01",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_01",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_02",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_02",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_03",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_03",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_04",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_04",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_05",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_05",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_06",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_06",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_07",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_07",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_08",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_08",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_09",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_09",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_10",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_10",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_11",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_11",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_12",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_12",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_13",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_13",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_14",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_14",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_15",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_15",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_16",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_16",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_17",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_17",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_18",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_18",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_19",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_19",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_20",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_20",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_21",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_21",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_22",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_22",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_23",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_23",
+      "status": "PASS"
+    },
+    {
+      "id": "native_values_24",
+      "status": "PASS"
+    },
+    {
+      "id": "availability_provenance_24",
+      "status": "PASS"
+    },
+    {
+      "id": "144_native_observations",
+      "status": "PASS"
+    },
+    {
+      "id": "first_actual_stop",
+      "status": "PASS"
+    },
+    {
+      "id": "old_boot_credentials_rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_01",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_02",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_03",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_04",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_05",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_06",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_07",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_08",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_09",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_10",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_11",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_12",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_13",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_14",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_15",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_16",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_17",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_18",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_19",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_20",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_21",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_22",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_23",
+      "status": "PASS"
+    },
+    {
+      "id": "restart_and_retry_24",
+      "status": "PASS"
+    }
+  ],
+  "as_known_cutoff": "2026-10-22T13:59:44.749566+08:00",
+  "node_count": 24,
+  "native_observation_count": 144,
+  "actual_domain_processes": 2,
+  "actual_service_restart": true,
+  "view_digests": {
+    "1": "927f57224eabda251db07d6a925db8e13e63a7f04506483d21d33f9b8f026909",
+    "2": "07a2d3ba555953138044937930d7f06cfd7e1a9e6dcc13c49c3bd0017c82b25d",
+    "3": "90f10cecbd7a65de6ae636c7b921e8a5859f7aa3c9225ff0911d766423579930",
+    "4": "afd0cb75e1428d6672ca4015b12cdd65369ebc6b847db7790385a7d7c3c99811",
+    "5": "c32ae4d201baec3d2a216ac1534d326caabb6faa8c7006f7e15caef735fddf46",
+    "6": "683edf38fca8fdfdb0a1f152a913da91aa0f24a3e01ef0fe58ebabcfd71e999a",
+    "7": "48558412b86921778cd22cfbc174b19341f8fc68807f7dca515d2d678b96d412",
+    "8": "8de4bdd1863543b63f2314b8544f325074a035019ad167341d6373a27fa27e78",
+    "9": "eb3909f124e13ef43f8119da857bb86ceeb07860e41612f3829f8dd616763fcc",
+    "10": "149f478bba9032b05f3e7699059c69b653fa44127901fff61db61c6401ea0597",
+    "11": "8479d8c8429f67084f67858b3d12a38190d6035084560b324e226c086543e0f6",
+    "12": "a13277c0dbe0810d6aa88de2d0c75d8c196629140800aa363605b031376276ae",
+    "13": "79a7c588391ca6e23817f5dae3dcfee972362cef525c4a1f7d7b9a9fcc2c86e8",
+    "14": "e748eb45cd1ce0ab18032887cd15a1faa4fd4fc7d01a460c570721444c298f97",
+    "15": "e0d7676b31eb611113c66b4d66d64a29e5abb70523944b4db909fcb0fd283832",
+    "16": "5af7c73b6976f9cc30369d5e9220c6d38620bb88828b2bee9ebc38c4fb820a1f",
+    "17": "b6bebf112aa897852ec459e4bd69364b573d8f58eb7a1a1c2fd525aa406abcfa",
+    "18": "46b9ac11a37b36128205039d3da85a7d36438786f758ac5b8c3b7a6f5c37cbe8",
+    "19": "6240d334857b376ad3a7cd2e7452988638edc2098593032de330a6090346687a",
+    "20": "23e2340a6731bcdc3440e10929fda0c1fa649e991c2a7136818e02e27d8e8831",
+    "21": "9f6cc3531ecea91b8e72b0904dc91aafef9c0aeae967e7b3c8d4d48e6731b784",
+    "22": "ae8b3b623c0aeb9f09949233351e8473c984de291c8cc44a49ca36704f5b958d",
+    "23": "c6496e25b1156c41e9e9f277c94c0d374e4dabce6f9aeec1e58310bb7eabd8d4",
+    "24": "766c4c36afe2311e49d0aae22ac33e481ff51d76c5cdb14da67e17e62a6b583e"
+  },
+  "stop": {
+    "even": "STOPPED",
+    "odd": "STOPPED",
+    "app": "STOPPED",
+    "opa": "NOT_STARTED",
+    "keycloak": "NOT_STARTED"
+  },
+  "completed_at": "2026-10-22T13:59:49.964156+08:00",
+  "publication_projection": {
+    "original_sha256": "92df746586e42cc34c63dd8ac7fc20b9e2462d1c9246c9e66f3e9e5a1bef8b77",
+    "redactions": "local filesystem paths only",
+    "historical_only": true,
+    "fresh_reproduction": "NOT_RUN",
+    "published_date": "2026-10-23"
+  }
+}

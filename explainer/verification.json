@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-10-23T10:19:19.687Z",
+  "artifactSha256": "968560172d822a47d9502c746d5065a5eab4b14c8d4c1d08f50750e9e1512bb1",
+  "passed": 21,
+  "failed": 0,
+  "results": [
+    {
+      "name": "offline artifact and clear design status",
+      "status": "PASS"
+    },
+    {
+      "name": "three view layouts and semantic handles",
+      "status": "PASS"
+    },
+    {
+      "name": "selection and edge explanation",
+      "status": "PASS"
+    },
+    {
+      "name": "tooltip above graph",
+      "status": "PASS"
+    },
+    {
+      "name": "drag-save-refresh and per-view scope",
+      "status": "PASS"
+    },
+    {
+      "name": "collision rejection preserves prior position",
+      "status": "PASS"
+    },
+    {
+      "name": "hide persistence and restore",
+      "status": "PASS"
+    },
+    {
+      "name": "hidden default selection and search restore",
+      "status": "PASS"
+    },
+    {
+      "name": "shared layout and reset",
+      "status": "PASS"
+    },
+    {
+      "name": "locate source and verify without evidence upgrade",
+      "status": "PASS"
+    },
+    {
+      "name": "pending and refusal separately block contribution",
+      "status": "PASS"
+    },
+    {
+      "name": "counterproposal expiry and withdrawal are not permission",
+      "status": "PASS"
+    },
+    {
+      "name": "resource pledge does not replace personal permission",
+      "status": "PASS"
+    },
+    {
+      "name": "compute quarantine review and exactly one delivery",
+      "status": "PASS"
+    },
+    {
+      "name": "withdrawal stops future but retains delivered fact",
+      "status": "PASS"
+    },
+    {
+      "name": "withdrawal before release invalidates pending output",
+      "status": "PASS"
+    },
+    {
+      "name": "PNG actual download and visible scope",
+      "status": "PASS"
+    },
+    {
+      "name": "cross-view search opens real node and provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "dark mode and desktop overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile all views and accessible selection",
+      "status": "PASS"
+    },
+    {
+      "name": "no browser errors or external network requests",
+      "status": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "humanVisualReview": "pending",
+  "scope": "Offline explainer only; no actual PTDS, identity, consent or privacy infrastructure tested"
+}

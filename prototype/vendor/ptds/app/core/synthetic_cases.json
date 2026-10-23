@@ -1,0 +1,109 @@
+{
+  "schema": "synthetic-cases/0.1",
+  "note_zh": "合成病例，仅用于 DEMO 实例。一个合成病例 = 一个 DEMO 实例（单人单实例同样适用于合成病例）。数值合理性由队内专家复核。expected 为参考实现在 MEDIUM 灵敏度下的实测结果。",
+  "base_flags": {
+    "FEVER": "true",
+    "SJIA_KNOWN_OR_SUSPECTED": "true",
+    "LAB_NOT_OTHERWISE_EXPLAINED": "true",
+    "ARTHRITIS": "true",
+    "CNS_INVOLVEMENT": "false",
+    "HEMORRHAGE": "false"
+  },
+  "cases": {
+    "C2": {
+      "purpose_zh": "主演示病例：三个时点逐步恶化",
+      "timepoints": [
+        {"at": "2026-10-01T08:00:00+08:00", "values": {"FERRITIN": ["450", "ng/mL"], "PLT": ["280", "×10^9/L"], "AST": ["35", "U/L"], "TG": ["140", "mg/dL"], "FIB": ["420", "mg/dL"], "LDH": ["320", "U/L"]}},
+        {"at": "2026-10-04T08:00:00+08:00", "values": {"FERRITIN": ["1500", "ng/mL"], "PLT": ["190", "×10^9/L"], "AST": ["60", "U/L"], "TG": ["150", "mg/dL"], "FIB": ["380", "mg/dL"], "LDH": ["600", "U/L"]}},
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["4200", "ng/mL"], "PLT": ["150", "×10^9/L"], "AST": ["95", "U/L"], "TG": ["180", "mg/dL"], "FIB": ["300", "mg/dL"], "LDH": ["950", "U/L"]}}
+      ],
+      "expected": {
+        "2026-10-01": {"R1": "NOT_MET", "R2": "INDETERMINATE", "R3": "NOT_MET", "score": "-3.455", "dynamic": "NOT_EVALUABLE", "level": "NONE"},
+        "2026-10-04": {"R1": "NOT_MET", "R2": "INDETERMINATE", "R3": "NOT_MET", "score": "-2.64", "dynamic": "ALERT", "level": "ALERT"},
+        "2026-10-06": {"R1": "MET", "R2": "INDETERMINATE", "R3": "MET", "score": "-1.58", "dynamic": "ALERT", "level": "ALERT"}
+      }
+    },
+    "C5": {
+      "purpose_zh": "国内单位：结论必须与 C2 的 t3 完全一致",
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["4200", "μg/L"], "PLT": ["150", "×10^9/L"], "AST": ["95", "U/L"], "TG": ["2.03", "mmol/L"], "FIB": ["3.0", "g/L"], "LDH": ["950", "U/L"]}}
+      ],
+      "expected": {
+        "2026-10-06": {"R1": "MET", "R3": "MET", "score": "-1.58", "level": "ALERT", "canonical": {"TG": "179.7971", "FIB": "300", "FERRITIN": "4200"}}
+      }
+    },
+    "C6": {
+      "purpose_zh": "边界：≤ 与 > 的取等",
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["685", "ng/mL"], "PLT": ["181", "×10^9/L"], "AST": ["48", "U/L"], "TG": ["156", "mg/dL"], "FIB": ["360", "mg/dL"]}}
+      ],
+      "expected": {"2026-10-06": {"R1": "MET"}}
+    },
+    "C4": {
+      "purpose_zh": "缺铁蛋白，其余同 C2 的 t3",
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"PLT": ["150", "×10^9/L"], "AST": ["95", "U/L"], "TG": ["180", "mg/dL"], "FIB": ["300", "mg/dL"], "LDH": ["950", "U/L"]}}
+      ],
+      "expected": {"2026-10-06": {"R1": "INDETERMINATE", "R3": "INDETERMINATE", "level": "UNDETERMINED"}}
+    },
+    "C4b": {
+      "purpose_zh": "铁蛋白满足，附加项真 0、未知 2",
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["900", "ng/mL"], "AST": ["40", "U/L"], "FIB": ["400", "mg/dL"]}}
+      ],
+      "expected": {"2026-10-06": {"R1": "INDETERMINATE"}}
+    },
+    "C4c": {
+      "purpose_zh": "铁蛋白满足，附加项真 0、未知 1",
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["900", "ng/mL"], "PLT": ["300", "×10^9/L"], "AST": ["40", "U/L"], "TG": ["100", "mg/dL"]}}
+      ],
+      "expected": {"2026-10-06": {"R1": "NOT_MET"}}
+    },
+    "C8": {
+      "purpose_zh": "带比较符的铁蛋白 >2000",
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["2000", "ng/mL", ">"], "PLT": ["150", "×10^9/L"], "AST": ["95", "U/L"], "TG": ["180", "mg/dL"], "FIB": ["300", "mg/dL"], "LDH": ["950", "U/L"]}}
+      ],
+      "expected": {"2026-10-06": {"R1": "MET", "R3": "INDETERMINATE", "level": "ALERT"}}
+    },
+    "C3": {
+      "purpose_zh": "FEVER = FALSE",
+      "flags": {"FEVER": "false"},
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["4200", "ng/mL"], "PLT": ["150", "×10^9/L"], "AST": ["95", "U/L"], "TG": ["180", "mg/dL"], "FIB": ["300", "mg/dL"], "LDH": ["950", "U/L"]}}
+      ],
+      "expected": {"2026-10-06": {"R1": "NOT_APPLICABLE", "R3": "NOT_APPLICABLE", "score": "-1.58", "level": "NONE"}},
+      "expected_history": "v0.3 期望为 R3 MET / ALERT（缺发热前提）；v0.4 按原文前提修订，待专家核实"
+    },
+    "C9": {
+      "purpose_zh": "HLH-2004：已知为真 3 项、未知 3 项",
+      "flags": {"SPLENOMEGALY": "true"},
+      "timepoints": [
+        {"at": "2026-10-06T08:00:00+08:00", "values": {"FERRITIN": ["4200", "ng/mL"], "PLT": ["150", "×10^9/L"], "AST": ["95", "U/L"], "TG": ["180", "mg/dL"], "FIB": ["300", "mg/dL"], "LDH": ["950", "U/L"], "HB": ["85", "g/L"], "ANC": ["2.0", "×10^9/L"]}}
+      ],
+      "expected": {"2026-10-06": {"R2": "INDETERMINATE", "R2_met": 3, "R2_unknown": 3}}
+    },
+    "C10": {
+      "purpose_zh": "观察级路径：只有一般指标触发",
+      "timepoints": [
+        {"at": "2026-10-01T08:00:00+08:00", "values": {"FERRITIN": ["400", "ng/mL"], "PLT": ["300", "×10^9/L"], "AST": ["30", "U/L"], "TG": ["120", "mg/dL"], "FIB": ["400", "mg/dL"], "LDH": ["300", "U/L"]}},
+        {"at": "2026-10-04T08:00:00+08:00", "values": {"FERRITIN": ["450", "ng/mL"], "PLT": ["290", "×10^9/L"], "AST": ["50", "U/L"], "TG": ["125", "mg/dL"], "FIB": ["400", "mg/dL"], "LDH": ["500", "U/L"]}}
+      ],
+      "expected": {
+        "2026-10-01": {"R1": "NOT_MET", "R3": "NOT_MET", "score": "-3.46", "level": "NONE"},
+        "2026-10-04": {"R1": "NOT_MET", "R3": "NOT_MET", "score": "-3.225", "dynamic": "WATCH", "level": "WATCH"}
+      }
+    }
+  },
+  "corrections": {
+    "C7": {
+      "purpose_zh": "在 C2 上更正 t3 铁蛋白 4200 → 420",
+      "case": "C2",
+      "at": "2026-10-06T08:00:00+08:00",
+      "code": "FERRITIN",
+      "value": ["420", "ng/mL"],
+      "expected": {"stale": ["2026-10-06"], "after_recompute": {"R1": "NOT_MET", "R3": "MET", "score": "-1.958", "dynamic": "WATCH", "level": "ALERT"}, "new_alert": false}
+    }
+  }
+}
