@@ -7,6 +7,7 @@ import re
 from contextlib import contextmanager
 from pathlib import Path
 from .isolation import safe_path, ConfigError
+from .local_environment import load_java
 
 ROOT=Path(__file__).resolve().parents[1]
 KEYCLOAK_PID_OPTION="-DCoreEnvironmentBean.processImplementationClassName=com.arjuna.ats.internal.arjuna.utils.MBeanProcessId"
@@ -45,6 +46,7 @@ def _process_lock(name,runtime):
             if os.name=="nt":msvcrt.locking(handle.fileno(),msvcrt.LK_UNLCK,1)
             else:fcntl.flock(handle.fileno(),fcntl.LOCK_UN)
 def child_environment(runtime):
+    java_home=load_java(ROOT)
     runtime=safe_path(runtime, ROOT/".runtime")
     tmp=runtime/"tmp";tmp.mkdir(parents=True,exist_ok=True)
     # Do not pass ambient application secrets, proxies, REAL instance config or user homes.
@@ -57,8 +59,8 @@ def child_environment(runtime):
                 "USERPROFILE":str(home),"APPDATA":str(home/"AppData"/"Roaming"),
                 "LOCALAPPDATA":str(home/"AppData"/"Local"),
                 "PATH":os.pathsep.join([str(ROOT/".venv"/"Scripts"),
-                          "D:/Program Files/Eclipse Adoptium/jdk-21.0.8.9-hotspot/bin",str(system/"System32")]),
-                "JAVA_HOME":"D:/Program Files/Eclipse Adoptium/jdk-21.0.8.9-hotspot",
+                          str(java_home/"bin"),str(system/"System32")]),
+                "JAVA_HOME":str(java_home),
                 # Use Narayana's built-in JVM PID provider, not a bound TCP port.
                 # Do not disable transaction recovery or transaction status checks.
                 "JAVA_OPTS_APPEND":f'-Xms128m -Xmx1024m -Djava.io.tmpdir="{tmp}" -Duser.home="{home}" '

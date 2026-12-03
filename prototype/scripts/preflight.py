@@ -10,6 +10,7 @@ sys.path.insert(0,str(ROOT))
 from rwe.isolation import validate_config,port_available
 from rwe.dependencies import verify_wheel_lock,verify_binary_lock
 from rwe.build_lock import verify_code_lock
+from rwe.local_environment import load_java
 def check(config_path):
     doc=validate_config(json.loads(config_path.read_text(encoding="utf-8")),ROOT)
     receipt=ROOT/"artifacts"/"source-receipt.json"
@@ -21,11 +22,13 @@ def check(config_path):
     for name,check_fn in [("wheel_integrity",verify_wheel_lock),("binary_integrity",verify_binary_lock)]:
         try:integrity[name]={"verified":check_fn(ROOT),"ok":True}
         except Exception as e:integrity[name]={"ok":False,"reason":str(e)}
+    try:load_java(ROOT);integrity['java_selection']={'ok':True}
+    except Exception as e:integrity['java_selection']={'ok':False,'reason':str(e)}
     checks={"source_verified":source_ok,"private_python":(ROOT/".venv"/"Scripts"/"python.exe").exists(),
             "python_lock":(ROOT/"python-wheels.lock.json").exists(),
             "keycloak":(ROOT/".tools"/"keycloak-26.8.1"/"bin"/"kc.bat").exists(),
             "opa":(ROOT/".tools"/"opa.exe").exists(),
-            "java":Path("D:/Program Files/Eclipse Adoptium/jdk-21.0.8.9-hotspot/bin/java.exe").exists(),
+            "java":integrity['java_selection']['ok'],
             "disk_headroom":shutil.disk_usage(ROOT).free>5*1024**3,
             **{name:entry["ok"] for name,entry in integrity.items()}}
     try:verify_code_lock(ROOT);checks['build_integrity']=True

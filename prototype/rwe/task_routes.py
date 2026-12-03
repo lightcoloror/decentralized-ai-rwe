@@ -6,6 +6,7 @@ from .node_api import RPCError
 from .release import ReleaseError
 from .routes import read_body,error_envelope
 from .tasks import TaskService,TaskError
+from .owner_audit import owner_revocation_status
 
 def register_task_routes(app,doc,runtime):
     tasks=TaskService(runtime,app.state.studies,app.state.nodes,app.state.identity.settings["principals"])
@@ -84,6 +85,7 @@ def register_task_routes(app,doc,runtime):
         if request.query_params and dict(request.query_params)!={"scope":"mine"}:raise RPCError("SCOPE_NOT_ALLOWED")
         if actor.get("person") is not None:
             owned=app.state.nodes.call(actor["person"],"/rwe/v1/owner",{},session)
-            return {"scope":"SELF_ONLY","grants":owned["grants"],"usage":owned.get("usage",[])}
+            return {"scope":"SELF_ONLY","grants":owned["grants"],"usage":owned.get("usage",[]),
+                    "revocations":owner_revocation_status(actor,owned,app.state.nodes,session,tasks.releases)}
         visible=app.state.studies.list(actor)
         return {"scope":"ASSIGNED_STUDIES_ONLY","studies":[{"study_id":r["study_id"],"revision":r["revision"],"protocol_hash":r["protocol_hash"]} for r in visible]}

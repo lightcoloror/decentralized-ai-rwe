@@ -50,6 +50,7 @@ def main():
         java=probe([str(Path(env["JAVA_HOME"])/"bin"/"java.exe"),"--version"],env)
         if "21.0.8" not in java:raise RuntimeError("EXPECTED_EXISTING_JDK_CHANGED")
         report["java"]={"version":java,"executable_sha256":sha256(Path(env["JAVA_HOME"])/"bin"/"java.exe")}
+        report['java_selection_sha256']=sha256(ROOT/'.tools/java-runtime.json')
         lib=ROOT/".tools"/"keycloak-26.8.1"/"lib"/"lib"
         classpath=os.pathsep.join(str(lib/part/"*") for part in ["main","boot"])
         pid_probe=probe([str(Path(env["JAVA_HOME"])/"bin"/"java.exe"),KEYCLOAK_PID_OPTION,

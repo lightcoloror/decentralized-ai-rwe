@@ -26,6 +26,8 @@ def start_stack(config_path,stage="P0"):
     if not receipt.is_file():raise ConfigError("COMPONENT_PROBES_NOT_RUN")
     proof=json.loads(receipt.read_text(encoding="utf-8"))
     if proof.get("status")!="PASS":raise ConfigError("COMPONENT_PROBES_NOT_PASSED")
+    if proof.get('java_selection_sha256')!=sha256(ROOT/'.tools/java-runtime.json'):
+        raise ConfigError('JAVA_COMPONENT_PROBE_STALE')
     for path in [ROOT/"ptds-source.lock.json",ROOT/"python-wheels.lock.json",ROOT/"artifacts"/"binary-lock.json"]:
         if proof.get("locks",{}).get(path.name)!=sha256(path):raise ConfigError("COMPONENT_PROBES_STALE")
     runtime=safe_path(doc["runtime_root"],ROOT/".runtime");runtime.mkdir(parents=True,exist_ok=True)

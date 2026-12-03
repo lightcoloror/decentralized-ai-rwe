@@ -1,6 +1,7 @@
 'use strict';
 const main=document.querySelector('#main'),notice=document.querySelector('#notice');
 let me,csrf,directory,studies=[],draft=null,activePage='',busy=false;
+let renderQueue=Promise.resolve();
 const commandKeys=new Map();
 const errors={TEMPLATE_UNSUPPORTED_OR_QUESTION_INVALID:'不支持此模板，或问题内容无效。第一版不能进行因果分析或因素筛选。',TASK_NOT_AUTHORIZED_OR_NOT_READY:'任务权限或前置条件未满足，请核对授权、资源、版本与复核状态。',RELEASE_NOT_AUTHORIZED_OR_NOT_READY:'放行条件未满足、单次许可已到期或查询组合受限；没有交付新结果。',AUTHENTICATION_REQUIRED_OR_UNAVAILABLE:'登录已到期或身份服务不可用，请重新登录。',REVISION_OR_IDEMPOTENCY_CONFLICT:'版本或重复请求内容冲突，请刷新并核对已有回执。'};
 const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -17,14 +18,36 @@ async function api(path,body,commandKey){const signature=path+'\n'+JSON.stringif
 function people(text){const list=text.split(/[，,\s]+/).filter(Boolean).map(Number);if(!list.length||list.some(p=>!Number.isInteger(p)||p<1||p>24))throw new Error('请填写 1—24 的合成节点编号，用逗号分隔。');return [...new Set(list)];}
 function header(title,lead){return `<div class="split"><h1>${title}</h1>${button('刷新','refresh')}</div><p class="lead">${lead}</p>`;}
 function table(head,rows){return `<div class="table-wrap"><table><thead><tr>${head.map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;}
+function revocationView(view){
+  if(!view)return '';
+  let html='<section id="revocation-status"><h2>撤回进度与交付记录</h2><p class="muted">节点、放行账本和执行进程分别核对。历史事件保留原样，下方显示本次查询到的状态。</p>';
+  const barrierLabels={CONFIRMED:'已确认阻止旧许可的新交付',PENDING:'尚未确认，请继续核对',OUTDATED:'屏障版本落后，尚未确认本次撤回'};
+  const orderLabels={BEFORE_BARRIER:'在撤回屏障之前提交',NO_CONFIRMED_BARRIER:'尚无屏障记录可比较顺序',AFTER_BARRIER_REQUIRES_REVIEW:'在屏障之后提交，需要复核'};
+  for(const r of view.entries){
+    html+=`<section class="panel" data-revocation="${e(r.grant_id)}"><h3 class="code">${e(r.grant_id)}</h3><p>节点许可：${e(state(r.node_state))} · r${e(r.node_revision)}${r.revoked_at?'；撤回时间 '+e(new Date(r.revoked_at*1000).toLocaleString()):''}</p><p>放行屏障：${e(barrierLabels[r.barrier.state]||'状态未知')}${r.barrier.seq!==null?'；账本序号 '+e(r.barrier.seq):''}</p><p>执行停止：${r.stop_state==='STOPPED'?'已确认停止':'尚未确认停止（UNKNOWN_STOP）'}</p>`;
+    if(r.node_state!=='REVOKED')html+='<p class="note">放行账本已有屏障，但个人节点尚未确认撤回。不能把屏障记录视为节点已撤回。</p>';
+    if(r.deliveries.length){
+      html+='<p>以下交付访问权已经提交，撤回不会召回已有副本。</p>'+table(['交付','提交顺序','收件事实'],r.deliveries.map(d=>`<tr><td class="code">${e(d.delivery_id)}</td><td>${e(orderLabels[d.order]||'顺序未知')} · #${e(d.commit_seq)}</td><td>${d.receipt_state==='RECEIPT_RECORDED'?'已有受众确认收件（不代表全部受众）':'可收件，尚无确认回执'}</td></tr>`));
+    }else html+='<p>截至本次账本快照，没有查到使用此许可且已提交的交付访问权。</p>';
+    html+='</section>';
+  }
+  if(!view.entries.length)html+='<p class="empty">暂无撤回记录。</p>';
+  return html+`<p class="muted">查询完成于 ${e(new Date(view.checked_at*1000).toLocaleString())}；放行账本快照 #${e(view.release_ledger_seq)}。不同来源不是同时读取，点击“刷新”可重新核对。</p></section>`;
+}
 function materials(id='materials'){return `<label for="${id}">约定受众</label><select id="${id}"><option value="SIMULATED_PUBLIC">模拟公开：本演示空间的账户</option><option value="INTERNAL">内部：研究者与模拟收件账户</option></select>`;}
 function studyOptions(){return studies.filter(s=>s.owner_ref===me.subject).map(s=>`<option value="${s.study_id}">${e(s.protocol.question)} · v${s.revision}</option>`).join('');}
 function requireRole(role){if(me.roles.includes(role))return true;main.innerHTML+=`<p class="empty">当前账户没有 ${e(role)} 角色。可查看自己被指定参与的研究；没有管理员全读入口。</p>`;return false;}
-async function render(){
+function render(){
+  // Initial login, hash navigation and refresh may overlap. Each view appends
+  // several awaited sections; serialize complete renders to prevent mixed or
+  // duplicated panels. Recover the queue after a failed request.
+  renderQueue=renderQueue.catch(()=>{}).then(renderCurrentPage);
+  return renderQueue;
+}
+async function renderCurrentPage(){
   activePage=location.hash.slice(1)||'questions';if(!['questions','data','resources','tasks','results'].includes(activePage))activePage='questions';
   main.setAttribute('aria-busy','true');document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+activePage?'page':'false'));
-  studies=(await api('/rwe/v1/studies')).studies;
-  try{await views[activePage]();}finally{main.setAttribute('aria-busy','false');}
+  try{studies=(await api('/rwe/v1/studies')).studies;await views[activePage]();}finally{main.setAttribute('aria-busy','false');}
 }
 const views={
 async questions(){
@@ -49,6 +72,7 @@ async data(){
   if(!own.requests.length)main.innerHTML+='<p class="empty">尚未收到申请。</p>';
   main.innerHTML+='<h2>我的研究许可</h2>'+table(['许可','状态 / 版本','操作'],own.grants.map(g=>`<tr><td class="code">${e(g.grant_id)}</td><td>${e(state(g.state))} · r${g.revision}</td><td>${g.state==='ACTIVE'?button('撤回此许可','revoke',g.grant_id,'','danger'):'保留历史记录'}</td></tr>`));
   main.innerHTML+='<p class="muted">撤回阻止后续未提交使用；不能召回已经交付的副本。屏障、节点状态和停止状态分别显示。</p>';
+  const audit=await api('/rwe/v1/audit');main.innerHTML+=revocationView(audit.revocations);
 },
 async resources(){
   main.innerHTML=header('资源承诺','资源方决定是否接受已经确认的条件。承诺只提供执行额度，不代替任何人的数据授权。');
@@ -70,7 +94,7 @@ async results(){
   const deliveries=(await api('/rwe/v1/deliveries')).deliveries;
   for(const d of deliveries)main.innerHTML+=`<section class="panel"><h3>${e(d.delivery_id)}</h3>${button('读取已获准交付','delivery',d.delivery_id)}<div id="delivery-${d.delivery_id}"></div></section>`;
   if(!deliveries.length)main.innerHTML+='<p class="empty">没有可收件的交付；隔离结果不会提前显示。</p>';
-  const audit=await api('/rwe/v1/audit');main.innerHTML+='<h2>当前账户的审计范围</h2><p>'+e(audit.scope)+'</p>'+json(audit);
+  const audit=await api('/rwe/v1/audit');main.innerHTML+=revocationView(audit.revocations)+'<h2>当前账户的审计范围</h2><p>'+e(audit.scope)+'</p><details><summary>原始审计记录（保留历史状态）</summary>'+json(audit)+'</details>';
 }}
 const actions={
 async draft(){draft=await api('/rwe/v1/ai/drafts',{question:selected('question'),template_id:selected('template')});document.querySelector('#draft').innerHTML=`<div class="note"><strong>AI 固定替身 · 未确认</strong><p>${e(draft.suggestion)}</p><small>${e(draft.limitation)}</small></div>`;document.querySelector('[data-action=confirm]').disabled=false;},
