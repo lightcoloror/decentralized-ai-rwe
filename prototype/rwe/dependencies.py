@@ -18,6 +18,8 @@ def project_code_digest(root):
                 entries[path.relative_to(root).as_posix()]=sha256(path)
     for name in ["requirements.txt","config.synthetic.json"]:
         entries[name]=sha256(root/name)
+    selection=root/'.tools/java-runtime.json'
+    entries['.tools/java-runtime.json']=sha256(safe_path(selection,root)) if selection.exists() else None
     return hashlib.sha256(json.dumps(entries,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 
 def sha256(path):
