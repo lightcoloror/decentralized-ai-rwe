@@ -53,3 +53,9 @@ explainer/          三视图互动图解、源代码、离线成品和检查回
 本项目自有代码和自有文档采用 [Apache-2.0](LICENSE)，不改变第三方作品的权利。PTDS、sqlite-memory、React/React Flow 及其间接依赖分别保留原许可和署名，详见 [第三方清单](THIRD_PARTY_NOTICES.md)。引用的论文、外部页面及原始研究数据不因此被重新许可。
 
 整理：2026-10-23 · Codex（具体运行模型变体未独立核验）。历史文档保留其原署名与时间。
+
+## 关于作者
+
+我是[阿灿](https://tuyujia.com.cn/acan/)，一个学了 8 年中医、现在做保险经纪、业余时间用 AI 做软件的人。
+
+如果你好奇我平时还折腾些什么，欢迎翻翻[我的开源工具箱](https://tuyujia.com.cn/acan/tools.html)。
